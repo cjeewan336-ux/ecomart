@@ -1,0 +1,25 @@
+header {
+	background: rgba(0, 51, 5, 0.95) !important;
+	backdrop-filter: blur(15px) !important;
+}
+
+header .logo {
+	color: #ffffff !important;
+}
+
+header .logo i {
+	color: #ffffff !important;
+}
+
+header .navbar a {
+	color: #ffffff !important;
+}
+
+header .icons i {
+	border: 1px solid rgba(255, 255, 255, 0.3) !important;
+	color: #ffffff !important;
+}
+
+header #menu-icon {
+	color: #ffffff !important;
+}

@@ -1,0 +1,259 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>EcoMart - Contact Us</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/contact.css">
+		<script src="https://unpkg.com/scrollreveal"></script>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+		<link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"  />
+
+	<link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	</head>
+	<body class="is-preload">
+
+		<!-- Header section -->
+<header>
+	<a href="index.html" class="logo"><i class="fas fa-leaf"></i> EcoMart</a>
+	<ul class="navbar">
+		<li><a href="index.html" class="nav-home">Home</a></li>
+		<li><a href="about.html" class="nav-about">About</a></li>
+		<li><a href="products.html" class="nav-products">Products</a></li>
+		<li><a href="blog.html" class="nav-blog">Blog</a></li>
+		<li><a href="contact.html" class="nav-contact active">Contact Us</a></li>
+	</ul>
+	<div class="icons">
+		<a href="#"><i class="ri-search-line"></i></a>
+		<a href="#"><i class="ri-user-line"></i></a>
+		<a href="#"><i class="ri-shopping-cart-line"></i></a>
+		<a href="#"><i class="ri-news-line"></i></a>
+		<div class="bx bx-menu" id="menu-icon"></div>
+	</div>
+</header>
+
+<!-- Contact Header -->
+<section class="contact-header">
+	<h1>Get in Touch</h1>
+	<p>We'd love to hear from you. Let's talk about sustainable living.</p>
+</section>
+
+<!-- Main Contact Section -->
+<section class="contact-main">
+	<div class="contact-wrapper">
+		<!-- Contact Information -->
+		<div class="contact-info">
+			<h3><i class="fas fa-address-card"></i> Contact Information</h3>
+			
+			<div class="info-item">
+				<div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+				<div class="info-content">
+					<h4>Address</h4>
+					<p>123 Green Street<br>Eco City, EC 12345<br>Nepal</p>
+				</div>
+			</div>
+
+			<div class="info-item">
+				<div class="info-icon"><i class="fas fa-phone"></i></div>
+				<div class="info-content">
+					<h4>Phone</h4>
+					<p>+977 (970) 123-4567<br>Mon - Fri, 9:00 AM - 6:00 PM</p>
+				</div>
+			</div>
+
+			<div class="info-item">
+				<div class="info-icon"><i class="fas fa-envelope"></i></div>
+				<div class="info-content">
+					<h4>Email</h4>
+					<p><a href="mailto:support@ecomart.com" style="color: var(--main-color); text-decoration: none;">support@ecomart.com</a><br>
+					<a href="mailto:info@ecomart.com" style="color: var(--main-color); text-decoration: none;">info@ecomart.com</a></p>
+				</div>
+			</div>
+
+			<div class="info-item">
+				<div class="info-icon"><i class="fas fa-clock"></i></div>
+				<div class="info-content">
+					<h4>Business Hours</h4>
+					<p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- Contact Form -->
+		<div class="contact-form">
+			<h3><i class="fas fa-paper-plane"></i> Send us a Message</h3>
+			<div class="form-message" id="formMessage"></div>
+			
+			<form id="contactForm">
+				<div class="form-row">
+					<div class="form-group">
+						<label for="name">Full Name <span class="required">*</span></label>
+						<input type="text" id="name" name="name" required>
+					</div>
+					<div class="form-group">
+						<label for="email">Email Address <span class="required">*</span></label>
+						<input type="email" id="email" name="email" required>
+					</div>
+				</div>
+
+				<div class="form-group">
+					<label for="subject">Subject <span class="required">*</span></label>
+					<input type="text" id="subject" name="subject" required>
+				</div>
+
+				<div class="form-group">
+					<label for="category">Category <span class="required">*</span></label>
+					<select id="category" name="category" required>
+						<option value="">Select a category...</option>
+						<option value="product-inquiry">Product Inquiry</option>
+						<option value="shipping">Shipping & Delivery</option>
+						<option value="returns">Returns & Refunds</option>
+						<option value="partnership">Partnership Inquiry</option>
+						<option value="feedback">General Feedback</option>
+						<option value="sustainability">Sustainability Question</option>
+						<option value="other">Other</option>
+					</select>
+				</div>
+
+				<div class="form-group">
+					<label for="message">Message <span class="required">*</span></label>
+					<textarea id="message" name="message" required placeholder="Tell us how we can help..."></textarea>
+				</div>
+
+				<div class="form-group">
+					<label>
+						<input type="checkbox" name="subscribe" id="subscribe">
+						Subscribe to our sustainability newsletter
+					</label>
+				</div>
+
+				<button type="submit" class="form-submit">Send Message</button>
+			</form>
+		</div>
+	</div>
+
+	<!-- FAQ Section -->
+	<div class="faq-section">
+		<h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+		
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>What is your return policy?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				We offer a 30-day money-back guarantee on all products. If you're not completely satisfied, simply return your item in its original condition for a full refund. Shipping costs for returns are covered by us to encourage sustainable choices.
+			</div>
+		</div>
+
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>How quickly will my order arrive?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				Standard shipping typically takes 5-7 business days. We offer expedited shipping (2-3 business days) for an additional fee. All orders are processed within 1 business day. We partner with eco-friendly shipping providers to minimize our carbon footprint.
+			</div>
+		</div>
+
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>Are your products truly eco-friendly?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				Yes! Every product on EcoMart meets strict sustainability criteria. We source from Fair Trade certified suppliers, use only biodegradable packaging, and work with brands that have transparent supply chains. Each product page includes detailed eco-certifications.
+			</div>
+		</div>
+
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>Do you ship internationally?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				Currently, we ship to all US states and Canada. International shipping options are coming soon. Sign up for our newsletter to be notified when we expand to your region.
+			</div>
+		</div>
+
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>What payment methods do you accept?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				We accept all major credit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, and Google Pay. All transactions are encrypted and secure. We're working on cryptocurrency payment options for tech-savvy customers.
+			</div>
+		</div>
+
+		<div class="faq-item">
+			<div class="faq-question" onclick="toggleFAQ(this)">
+				<span>Can I partner with EcoMart?</span>
+				<i class="fas fa-chevron-down faq-icon"></i>
+			</div>
+			<div class="faq-answer">
+				We love partnerships with sustainable brands and environmental organizations! Please select "Partnership Inquiry" in the contact form above, and our partnerships team will get back to you within 48 hours.
+			</div>
+		</div>
+	</div>
+
+</section>
+
+<!-- Footer -->
+<hr>
+<section class="contact">
+	<div class="main-contact">
+		<div class="contact-content">
+			<h5>Getting Started</h5>
+			<li><a href="#">Why Choose EcoMart</a></li>
+			<li><a href="#">Shop by Category</a></li>
+			<li><a href="#">Sustainability Guide</a></li>
+			<li><a href="#">FAQ</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Our Products</h5>
+			<li><a href="products.html">Eco-Friendly Essentials</a></li>
+			<li><a href="products.html">Home & Kitchen</a></li>
+			<li><a href="products.html">Personal Care</a></li>
+			<li><a href="products.html">Gift Sets</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Learn & Connect</h5>
+			<li><a href="blog.html">Sustainability Blog</a></li>
+			<li><a href="about.html">About EcoMart</a></li>
+			<li><a href="#">Eco Tips & Tricks</a></li>
+			<li><a href="contact.html">Customer Support</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Community</h5>
+			<li><a href="#">Join Our Movement</a></li>
+			<li><a href="#">Partnerships</a></li>
+			<li><a href="#">Refer a Friend</a></li>
+			<li><a href="#">Social Impact</a></li>
+		</div>
+	</div>
+</section>
+
+<div class="end-text">
+	<p>&copy; 2025 All Right Reserved by EcoMart</p>
+</div>
+
+<script src="assets/js/header.js"></script>
+<script src="assets/js/contact.js"></script>
+
+	</body>
+</html>

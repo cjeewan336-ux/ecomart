@@ -1,0 +1,247 @@
+.contact-header {
+	padding: 3rem 0;
+	text-align: center;
+	background: linear-gradient(135deg, rgba(0, 51, 5, 0.1), rgba(0, 51, 5, 0.05));
+	margin-top: 4rem;
+}
+
+.contact-header h1 {
+	font-size: 2.5rem;
+	color: var(--main-color);
+	margin-bottom: 0.5rem;
+}
+
+.contact-header p {
+	font-size: 1.1rem;
+	color: #555;
+}
+
+.contact-main {
+	max-width: 1000px;
+	margin: 3rem auto;
+	padding: 0 2rem;
+}
+
+.contact-wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 3rem;
+	margin-bottom: 4rem;
+}
+
+@media (max-width: 768px) {
+	.contact-wrapper {
+		grid-template-columns: 1fr;
+		gap: 2rem;
+	}
+}
+
+.contact-info {
+	background: white;
+	padding: 2rem;
+	border-radius: 8px;
+}
+
+.contact-info h3 {
+	color: var(--main-color);
+	font-size: 1.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.info-item {
+	display: flex;
+	align-items: flex-start;
+	margin-bottom: 1.5rem;
+}
+
+.info-icon {
+	color: var(--main-color);
+	font-size: 1.5rem;
+	margin-right: 1.5rem;
+	min-width: 30px;
+	text-align: center;
+}
+
+.info-content h4 {
+	color: #333;
+	margin-bottom: 0.3rem;
+}
+
+.info-content p {
+	color: #666;
+	font-size: 0.95rem;
+}
+
+.contact-form {
+	background: white;
+	padding: 2rem;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form h3 {
+	color: var(--main-color);
+	font-size: 1.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.form-group {
+	margin-bottom: 1.5rem;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 0.5rem;
+	color: #333;
+	font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+	width: 100%;
+	padding: 0.8rem;
+	border: 1px solid #e5e7eb;
+	border-radius: 4px;
+	font-family: 'Inter', sans-serif;
+	font-size: 1rem;
+	transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+	outline: none;
+	border-color: var(--main-color);
+	box-shadow: 0 0 0 3px rgba(0, 51, 5, 0.1);
+}
+
+.form-group textarea {
+	resize: vertical;
+	min-height: 120px;
+}
+
+.form-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1rem;
+}
+
+@media (max-width: 768px) {
+	.form-row {
+		grid-template-columns: 1fr;
+	}
+}
+
+.form-submit {
+	background-color: var(--main-color);
+	color: white;
+	padding: 1rem 2rem;
+	border: none;
+	border-radius: 4px;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.form-submit:hover {
+	background-color: #002803;
+	transform: translateY(-2px);
+	box-shadow: 0 5px 15px rgba(0, 51, 5, 0.3);
+}
+
+.form-submit:active {
+	transform: translateY(0);
+}
+
+.form-message {
+	padding: 1rem;
+	border-radius: 4px;
+	margin-bottom: 1rem;
+	display: none;
+}
+
+.form-message.success {
+	background-color: rgba(76, 175, 80, 0.1);
+	color: #4caf50;
+	border: 1px solid #4caf50;
+}
+
+.form-message.error {
+	background-color: rgba(244, 67, 54, 0.1);
+	color: #f44336;
+	border: 1px solid #f44336;
+}
+
+.required {
+	color: #f44336;
+}
+
+.faq-section {
+	background: linear-gradient(135deg, rgba(0, 51, 5, 0.05), rgba(0, 51, 5, 0.02));
+	padding: 2rem;
+	border-radius: 8px;
+	margin-bottom: 3rem;
+}
+
+.faq-section h2 {
+	color: var(--main-color);
+	font-size: 1.8rem;
+	margin-bottom: 1.5rem;
+}
+
+.faq-item {
+	margin-bottom: 1.5rem;
+}
+
+.faq-question {
+	background: white;
+	padding: 1rem;
+	cursor: pointer;
+	border-radius: 4px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 600;
+	color: var(--main-color);
+	transition: all 0.3s ease;
+}
+
+.faq-question:hover {
+	background-color: rgba(0, 51, 5, 0.05);
+}
+
+.faq-answer {
+	background: white;
+	padding: 1rem;
+	display: none;
+	color: #555;
+	border-bottom: 1px solid #e5e7eb;
+}
+
+.faq-answer.active {
+	display: block;
+}
+
+.faq-icon {
+	transition: transform 0.3s ease;
+}
+
+.faq-icon.active {
+	transform: rotate(180deg);
+}
+
+header {
+	background-color: rgba(0, 51, 5, 0.95) !important;
+}
+
+header a, header .navbar a, header .icons a {
+	color: white !important;
+}
+
+header .logo,
+header .logo i {
+	color: white !important;
+}

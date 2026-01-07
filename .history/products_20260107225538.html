@@ -1,0 +1,308 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>EcoMart - Our Products</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/products.css">
+		<script src="https://unpkg.com/scrollreveal"></script>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+		<link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"  />
+
+	<link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+	</head>
+	<body class="is-preload">
+
+		<!-- Header section -->
+<header>
+	<a href="index.html" class="logo"><i class="fas fa-leaf"></i> EcoMart</a>
+	<ul class="navbar">
+		<li><a href="index.html" class="nav-home">Home</a></li>
+		<li><a href="about.html" class="nav-about">About</a></li>
+		<li><a href="products.html" class="nav-products active">Products</a></li>
+		<li><a href="blog.html" class="nav-blog">Blog</a></li>
+		<li><a href="contact.html" class="nav-contact">Contact Us</a></li>
+	</ul>
+	<div class="icons">
+		<a href="#"><i class="ri-search-line"></i></a>
+		<a href="#"><i class="ri-user-line"></i></a>
+		<a href="#"><i class="ri-shopping-cart-line"></i></a>
+		<a href="#"><i class="ri-news-line"></i></a>
+		<div class="bx bx-menu" id="menu-icon"></div>
+	</div>
+</header>
+
+<!-- Products Header -->
+<section class="products-header">
+	<h1>Our Eco-Friendly Products</h1>
+	<p>Discover sustainable solutions for everyday living</p>
+</section>
+
+<!-- Products Section -->
+<section class="products-container">
+	<!-- Filter Buttons -->
+	<div class="filter-wrapper">
+		<div class="filter-section">
+			<button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+			<button class="filter-btn" onclick="filterProducts('drinkware')">Drinkware</button>
+			<button class="filter-btn" onclick="filterProducts('kitchen')">Kitchen</button>
+			<button class="filter-btn" onclick="filterProducts('storage')">Storage</button>
+			<button class="filter-btn" onclick="filterProducts('personal')">Personal Care</button>
+		</div>
+	</div>
+
+	<!-- Products Grid - Using existing .row structure from index.html -->
+	<div class="feature-content">
+		<!-- Product 1 -->
+		<div class="row" data-category="drinkware">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Best Seller</h6>
+					<h3>Bamboo Water Bottle <br><h5>from $24.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/bamboo-bottle.jpg" alt="Bamboo Water Bottle">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 2 -->
+		<div class="row" data-category="storage">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>New Arrival</h6>
+					<h3>Organic Cotton Tote Bag <br><h5>from $18.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/cotton_tote_bag.webp" alt="Organic Cotton Tote Bag">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 3 -->
+		<div class="row" data-category="kitchen">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Popular</h6>
+					<h3>Reusable Beeswax Food Wraps <br><h5>from $12.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/uniwraps-paperfoil.jpg" alt="Reusable Beeswax Food Wraps">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 4 -->
+		<div class="row" data-category="drinkware">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Trending</h6>
+					<h3>Stainless Steel Straw Set <br><h5>from $9.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/steel-straws.jpg" alt="Stainless Steel Straw Set">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 5 -->
+		<div class="row" data-category="kitchen">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Eco Essential</h6>
+					<h3>Bamboo Cutlery Set <br><h5>from $15.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/Bamboo-Cutlery-Set.png" alt="Bamboo Cutlery Set">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 6 -->
+		<div class="row" data-category="kitchen">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Kitchen Essential</h6>
+					<h3>Glass Food Storage Set <br><h5>from $32.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/glass-food-storage.jpg" alt="Glass Food Storage Set">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 7 -->
+		<div class="row" data-category="storage">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Shopping Essential</h6>
+					<h3>Reusable Produce Bags <br><h5>from $14.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/produce-bags.webp" alt="Reusable Produce Bags">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 8 -->
+		<div class="row" data-category="personal">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Natural Care</h6>
+					<h3>Eco-Friendly Dish Soap Bar <br><h5>from $7.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/reusable-soap.webp" alt="Eco-Friendly Dish Soap Bar">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 9 -->
+		<div class="row" data-category="storage">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Zero Waste</h6>
+					<h3>Compostable Trash Bags <br><h5>from $11.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/compostable-bags.jpg" alt="Compostable Trash Bags">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 10 -->
+		<div class="row" data-category="personal">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Tech & Green</h6>
+					<h3>Solar Phone Charger <br><h5>from $29.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/solar.jpg" alt="Solar Phone Charger">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 11 -->
+		<div class="row" data-category="drinkware">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>On-the-Go</h6>
+					<h3>Reusable Coffee Cup <br><h5>from $19.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/reusable-cup.avif" alt="Reusable Coffee Cup">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Product 12 -->
+		<div class="row" data-category="personal">
+			<div class="main-row">
+				<div class="row-text">
+					<h6>Personal Care</h6>
+					<h3>Bamboo Toothbrush Set <br><h5>from $8.99</h5> </h3>
+				</div>
+				<div class="row-img">
+					<img src="assets/images/bamboo-toothbrush.jpg" alt="Bamboo Toothbrush Set">
+				</div>
+				<div class="row-text">
+					<a href="#" class="row-btn">Add to Cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Footer -->
+<hr>
+<section class="contact">
+	<div class="main-contact">
+		<div class="contact-content">
+			<h5>Getting Started</h5>
+			<li><a href="#">Why Choose EcoMart</a></li>
+			<li><a href="#">Shop by Category</a></li>
+			<li><a href="#">Sustainability Guide</a></li>
+			<li><a href="#">FAQ</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Our Products</h5>
+			<li><a href="products.html">Eco-Friendly Essentials</a></li>
+			<li><a href="products.html">Home & Kitchen</a></li>
+			<li><a href="products.html">Personal Care</a></li>
+			<li><a href="products.html">Gift Sets</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Learn & Connect</h5>
+			<li><a href="blog.html">Sustainability Blog</a></li>
+			<li><a href="about.html">About EcoMart</a></li>
+			<li><a href="#">Eco Tips & Tricks</a></li>
+			<li><a href="contact.html">Customer Support</a></li>
+		</div>
+
+		<div class="contact-content">
+			<h5>Community</h5>
+			<li><a href="#">Join Our Movement</a></li>
+			<li><a href="#">Partnerships</a></li>
+			<li><a href="#">Refer a Friend</a></li>
+			<li><a href="#">Social Impact</a></li>
+		</div>
+	</div>
+</section>
+
+<div class="end-text">
+	<p>&copy; 2025 All Right Reserved by EcoMart</p>
+</div>
+
+<script src="assets/js/header.js"></script>
+<script src="assets/js/products.js"></script>
+
+	</body>
+</html>
